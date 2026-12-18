@@ -2,7 +2,7 @@
 - Check out my website for some blogs and recent activities i am doing, https://guohere.github.io/
 - Here we go again in 2026.
 - 🌱 I’m a graduate from Master's of AI in OTH Amberg Weiden.
-- 👀 I’m interested in NLP and VLM Challenges and projects.
+- 👀 I’m interested in a variety of AI fields as you can see in my repos, open to NLP and VLM, VLA related Jobs.
 
 <!---
 guohere/guohere is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
